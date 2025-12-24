@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.NAVBAR{
+    background-color: rgb(4, 4, 218);
+    color: azure;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.LOGO{
+    font-size: 1.5em;
+    font-weight: bold;
+
+}
+
+.NAVLINKS{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.NAVLINKS  a{
+    text-decoration: none;
+    color: white;
+    font-size: 1em;
+}
+
+.NAVLINKS a:hover{
+    color: aqua;
+}
+
+.HERO1{
+    border: 1px solid black;
+    height: auto;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.CON1{
+    /* border: 1px solid black; */
+    height: auto;
+    width: 50%;
+    display: flex;
+    padding: 10px;
+    flex-direction: column;
+}
+
+.CON2{
+   border: 1px solid black;
+    height: auto;
+    width: 45%;
+    display: flex;  
+    padding: 10px;
+    flex-direction: column;
+}
+
+.CON1A{
+/* border: 1px solid black; */
+width: 100%;
+font font-size: 1.5em;
+}
+
+.CON1B{
+/* border: 1px solid black; */
+width: 100%; 
+margin-top: 10px;
+}
+
+.CON2A{
+    /* border: 1px solid black; */
+    width: 100%;
+    font-size: 1em;
+}
+
+.CON2B{
+    /* border: 1px solid black; */
+    width: 100%;
+    margin-top: 10px;
+}
